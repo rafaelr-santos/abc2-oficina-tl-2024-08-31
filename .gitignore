@@ -1,0 +1,22 @@
+# Repositório público: tudo é ignorado, e só entra o que está liberado abaixo.
+# Bases de dados, credenciais, configurações locais e auxiliares do LaTeX ficam
+# de fora sem precisar ser listados. Para publicar um arquivo novo, libere-o aqui.
+/*
+
+# Raiz
+!/.gitignore
+!/README.md
+
+# Apresentação: fontes e PDF final
+!/presentation/
+/presentation/*
+!/presentation/index.tex
+!/presentation/index.pdf
+
+!/presentation/preamble/
+/presentation/preamble/*
+!/presentation/preamble/*.tex
+
+!/presentation/slides/
+/presentation/slides/*
+!/presentation/slides/*.tex
